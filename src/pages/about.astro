@@ -1,0 +1,119 @@
+---
+import ContactCTA from '../components/ContactCTA.astro';
+import Hero from '../components/Hero.astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Icon from '../components/Icon.astro';
+---
+
+<BaseLayout title="Contact | Jeanine White" description="About Jeanine White Lorem Ipsum">
+	<div class="stack gap-20">
+		<main class="wrapper about">
+			<Hero
+				title="Contact"
+				tagline=""
+			>
+				<!-- <img
+					width="1553"
+					height="873"
+					src="/assets/at-work.jpg"
+					alt="Jeanine White at work with a colleague"
+				/> -->
+			</Hero>
+
+			<section>
+				<h2 class="section-title">Background</h2>
+				<div class="content">
+  <p>
+    J'ai suivi une école de spécialisation en développement web, qui m'a permis d'obtenir un diplôme Bac+3 de Responsable de Projets Informatiques. Je poursuis actuellement un Master en Ingénierie du Web pour approfondir mes compétences techniques et méthodologiques.
+  </p>
+  <p>
+    Je m'intéresse également au réseau, à l'infrastructure et à l'automatisation, ainsi qu'à l'aspect humain dans la réalisation de projets. Mon objectif est de transformer une idée en un outil concret qui répond à un besoin réel.
+  </p>
+  <p>
+    Au cours de mes projets académiques, j'ai eu l'occasion de mettre en pratique diverses technologies et méthodes pour créer des applications web fiables et évolutives, en gardant toujours en tête l'impact concret pour l'utilisateur final.
+  </p>
+</div>
+			</section>
+				<section class="box skills">
+  <h2 class="section-title">Compétences</h2>
+  <div class="stack gap-4 lg:gap-6">
+    <div class="stack gap-2 lg:gap-4">
+      
+      <h3><Icon icon="code" color="var(--accent-regular)" size="2.5rem" gradient />Développement Web</h3>
+      <p>Création d’applications web modulaires, fiables et faciles à maintenir, toujours en pensant aux besoins et à la vision du client.</p>
+    </div>
+    <div class="stack gap-2 lg:gap-4">
+      
+      <h3><Icon icon="rocket-launch" color="var(--accent-regular)" size="2.5rem" gradient />Automatisation & Infrastructure</h3>
+      <p>Optimisation des processus et mise en place d’outils pour garantir des applications performantes et stables.</p>
+    </div>
+    <div class="stack gap-2 lg:gap-4">
+      
+      <h3><Icon icon="strategy" color="var(--accent-regular)" size="2.5rem" gradient />Gestion de projets & Support</h3>
+      <p>Accompagnement des projets pour qu’ils répondent concrètement aux besoins des clients et utilisateurs.</p>
+    </div>
+  </div>
+</section>
+		</main>
+
+		<ContactCTA />
+	</div>
+</BaseLayout>
+
+<style>
+	.about {
+		display: flex;
+		flex-direction: column;
+		gap: 3.5rem;
+	}
+
+	img {
+		margin-top: 1.5rem;
+		border-radius: 1.5rem;
+		box-shadow: var(--shadow-md);
+	}
+
+	section {
+		display: flex;
+		flex-direction: column;
+		gap: 0.5rem;
+		color: var(--gray-200);
+	}
+
+	.section-title {
+		grid-column-start: 1;
+		font-size: var(--text-xl);
+		color: var(--gray-0);
+	}
+
+	.content {
+		grid-column: 2 / 4;
+	}
+
+	.content :global(a) {
+		text-decoration: 1px solid underline transparent;
+		text-underline-offset: 0.25em;
+		transition: text-decoration-color var(--theme-transition);
+	}
+
+	.content :global(a:hover),
+	.content :global(a:focus) {
+		text-decoration-color: currentColor;
+	}
+
+	@media (min-width: 50em) {
+		.about {
+			display: grid;
+			grid-template-columns: 1fr 60% 1fr;
+		}
+
+		.about > :global(:first-child) {
+			grid-column-start: 2;
+		}
+
+		section {
+			display: contents;
+			font-size: var(--text-lg);
+		}
+	}
+</style>
