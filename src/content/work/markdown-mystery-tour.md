@@ -4,11 +4,11 @@ publishDate: 2023-06-15 00:00:00
 img: /assets/immacheck1.png
 img_alt: Immacheck application interface showing vehicle information lookup
 description: |
-  A vehicle information platform that provides detailed specs by license plate lookup. Find motor details, transmission data, and nearby inspection centers.
+  Immacheck est une application web qui permet d’obtenir rapidement les informations techniques d’un véhicule à partir de sa plaque d’immatriculation.
 tags:
   - Web App
-  - API Integration
-  - Search
+  - Intégration API
+  - React
 ---
 
 ## À propos du projet
@@ -33,5 +33,3 @@ L'interface principale permet de saisir une plaque d'immatriculation et d'obteni
 ### Recherche de centres de contrôle technique
 
 Au-delà des informations véhicule, l'application propose une fonctionnalité complémentaire permettant de localiser les centres de contrôle technique les plus proches de l'utilisateur.
-
-![Centres de contrôle technique à proximité](/assets/immacheck3.png)

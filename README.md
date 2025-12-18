@@ -28,3 +28,16 @@ All commands are run from the root of the project, from a terminal:
 ## 👀 Want to learn more?
 
 Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+
+## 🎨 Icons
+
+This project renders icons via the `Icon` component using inline SVG fragments defined in `src/components/IconPaths.ts`.
+
+- Add an icon: copy the SVG from a library (e.g. Phosphor, Font Awesome Free), remove the outer `<svg>` tag, and paste only the inner shapes (e.g. `<path>`, `<circle>`, `<rect>`) into `iconPaths` under a new key.
+- Stroke vs fill: remove any `stroke="#000"`; for filled shapes, set `stroke="none"` so they render properly with the component.
+- ViewBox scaling: the `Icon` component uses `viewBox="0 0 256 256"`. If your source SVG uses a different viewBox (e.g. 640), wrap shapes in a group with a scale transform, e.g. `<g transform="scale(0.4)">...</g>`.
+- Usage: reference by key, e.g. `<Icon icon="users" size="1.5em" />`.
+
+Credits: Some icons are adapted from Phosphor Icons and Font Awesome Free. Ensure you follow their licenses:
+- Phosphor Icons: https://phosphoricons.com/
+- Font Awesome Free: https://fontawesome.com/license/free

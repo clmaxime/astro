@@ -13,23 +13,20 @@ tags:
 
 ## À propos du projet
 
-Jobquest est un simulateur d'entretien d'embauche qui s'appuie sur un prompt IA pour générer des scénarios réalistes. L'utilisateur choisit le poste, le niveau d'expérience et le contexte; la plateforme adapte le ton et la difficulté pour offrir un entraînement crédible.
+Jobquest est un simulateur d'entretien d'embauche qui s'appuie sur un prompt IA pour générer des scénarios réalistes. L'utilisateur choisit le poste, le niveau d'expérience et le contexte; la plateforme adapte le ton et la difficulté pour personaliser la session.
 
-![Interface Jobquest](/assets/jobquest1.png)
+![Interface Jobquest](/assets/jobquest2.png)
 
 ## Modes d'entretien
 
-- Mode classique pour réviser les fondamentaux (pitch, parcours, motivations)
-- Mode technique avec questions spécifiques au métier et feedback immédiat
-- Mode stress test pour travailler la gestion du temps et des relances imprévues
-- Mode recruteur bienveillant pour s'exercer à valoriser ses expériences en douceur
+- Mode Personalisé (classique) pour réviser les fondamentaux (pitch, parcours, motivations).
+- Mode express pour s'entraînner en 5min.
+- Mode scénario, l'IA vous génère un scénario et vous intérroge dessus, utile pour travailler son improvisation et sa capacité d'adaptation.
+- Mode multilingue pour avoir un entretien en différentes langues.
 
-## Multilingue et adaptation culturelle
+## Utilisation
 
-Jobquest propose des entretiens en plusieurs langues afin de préparer des candidatures internationales. Les formulations et exemples sont adaptés aux codes culturels ciblés pour éviter les faux pas.
+Vous dialoguez avec l'IA qui s'adapte à votre comportement, si vous répondez à côté de la plaque ou que vous mentionnez un détail intéressant comme un projet ou une expérience, le recruteur réagira en fonction et vous demandera d'étoffer ou reformulera sa question.
 
-![Scénarios multilingues et sur-mesure](/assets/jobquest2.png)
+![Interface Jobquest](/assets/chat.png)
 
-## Scénarios sur mesure
-
-En précisant le rôle, la seniority et les attentes du poste, l'IA génère un fil de questions, relances et contre-arguments cohérents. Chaque session fournit un résumé des réponses, des points forts et des axes d'amélioration pour progresser rapidement.
