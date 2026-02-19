@@ -5,111 +5,142 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Icon from '../components/Icon.astro';
 ---
 
-<BaseLayout title="Contact | Jeanine White" description="About Jeanine White Lorem Ipsum">
-	<div class="stack gap-20">
-		<main class="wrapper about">
-			<Hero
-				title="Contact"
-				tagline=""
-			>
-				<!-- <img
-					width="1553"
-					height="873"
-					src="/assets/at-work.jpg"
-					alt="Jeanine White at work with a colleague"
-				/> -->
-			</Hero>
+<BaseLayout title="À propos | Neelay Wav" description="Découvrez mon parcours, mes compétences et mes projets dans le développement web, l'infrastructure et l'automatisation.">
+  <div class="stack gap-20">
+    <main class="wrapper about">
+      <Hero
+        title="À propos"
+        tagline="Développement Web, DevOps et projets techniques"
+      >
+        <!-- <img
+          width="1553"
+          height="873"
+          src="/assets/at-work.jpg"
+          alt="Neelay Wav at work"
+        /> -->
+      </Hero>
 
-			<section>
-				<h2 class="section-title">Parcours</h2>
-				<div class="content">
-  <p>
-    J'ai suivi une école de spécialisation en développement web, qui m'a permis d'obtenir un diplôme Bac+3 de Responsable de Projets Informatiques. <br>Je poursuis actuellement un Master en Ingénierie du Web pour approfondir mes compétences techniques et méthodologiques.
-  </p><br>
-  <p>
-    Je m'intéresse également au réseau, à l'infrastructure et à l'automatisation, ainsi qu'à l'aspect humain dans la réalisation de projets. <br>Mon objectif est de transformer une idée en un outil concret qui répond à un besoin réel.<br><br>
-  </p>
-  <p>
-    Au cours de mes projets académiques, j'ai eu l'occasion de mettre en pratique diverses technologies et méthodes pour créer des applications web fiables et évolutives, en gardant toujours en tête l'impact concret pour l'utilisateur final.
-  </p>
-</div>
-			</section>
-				<section class="box skills">
-  <h2 class="section-title">Compétences</h2>
-  <div class="stack gap-4 lg:gap-6">
-    <div class="stack gap-2 lg:gap-4">
-      
-      <h3><Icon icon="code" color="var(--accent-regular)" size="2.5rem" gradient />Développement Web</h3>
-      <p>Création d’applications et de sites web faciles à maintenir</p>
-    </div>
-    
-    <div class="stack gap-2 lg:gap-4">
-      
-      <h3><Icon icon="strategy" color="var(--accent-regular)" size="2.5rem" gradient />Gestion de projets & Support</h3>
-      <p>Accompagnement des projets pour qu’ils répondent concrètement aux besoins des clients et utilisateurs.</p>
-    </div>
+    <section>
+  <h2 class="section-title">Parcours</h2>
+  <div class="content">
+    <p>
+      J'ai suivi une école de spécialisation en développement web pendant trois ans, où j'ai acquis des bases solides en HTML, CSS, JavaScript et PHP natif. 
+      J'ai ensuite obtenu un diplôme Bac+3 de Responsable de Projets Informatiques et poursuis actuellement un Master en Ingénierie du Web pour approfondir mes compétences techniques et méthodologiques.
+    </p>
+    <br>
+    <p>
+      Je m'intéresse particulièrement à la virtualisation, à la conteneurisation, à la supervision et à l'automatisation des systèmes, ainsi qu'à l'impact concret pour l'utilisateur final. 
+      Mon objectif est de transformer une idée en un outil fiable et efficace, en gardant en tête la performance et la sécurité.
+    </p>
+    <br>
+    <p>
+      Je travaille actuellement sur un projet personnel de gestionnaire d'instances clients, qui me permet de centraliser et gérer plusieurs environnements : 
+      créer de nouvelles instances avec configuration personnalisée, modifier les existantes et exécuter des actions comme si elles étaient directement connectées à un serveur. 
+      Ce projet constitue un terrain pratique pour expérimenter la supervision, l'automatisation, les pipelines CI/CD et tester des concepts liés à l'intelligence artificielle.
+    </p>
+    <br>
+    <p>
+      Cette approche correspond directement aux missions de votre annonce : sécurisation des systèmes, optimisation des déploiements, supervision et observabilité de l'infrastructure, amélioration continue et anticipation des incidents. 
+      Elle illustre également mon intérêt pour les technologies modernes, l'automatisation avancée et l'intégration de l'IA dans les flux de travail.
+    </p>
   </div>
 </section>
-		</main>
 
-		<ContactCTA />
-	</div>
+      <section class="box skills">
+        <h2 class="section-title">Compétences</h2>
+        <div class="stack gap-6 lg:gap-8">
+
+          <div class="stack gap-2 lg:gap-4">
+            <h3><Icon icon="code" color="var(--accent-regular)" size="2.5rem" gradient />Développement & CI/CD</h3>
+            <p>
+              Création d’applications web fiables et évolutives avec HTML, CSS, JS et PHP natif, avec mise en place de pipelines CI/CD pour automatiser les déploiements et tests.
+            </p>
+          </div>
+
+          <div class="stack gap-2 lg:gap-4">
+            <h3><Icon icon="server" color="var(--accent-regular)" size="2.5rem" gradient />Infrastructure & DevOps</h3>
+            <p>
+              Virtualisation, conteneurisation, supervision et gestion d'instances pour garantir performance et fiabilité. Mon projet personnel de centralisation d'instances me permet de mettre ces concepts en pratique.
+            </p>
+          </div>
+
+          <div class="stack gap-2 lg:gap-4">
+            <h3><Icon icon="ai" color="var(--accent-regular)" size="2.5rem" gradient />Intérêt pour l’IA et l’automatisation avancée</h3>
+            <p>
+              Je m'intéresse à l'intelligence artificielle pour enrichir mes projets et explorer de nouvelles possibilités d'automatisation et d'optimisation des flux de travail. J'expérimente ces concepts en parallèle de mes projets.
+            </p>
+          </div>
+
+          <div class="stack gap-2 lg:gap-4">
+            <h3><Icon icon="strategy" color="var(--accent-regular)" size="2.5rem" gradient />Gestion de projets & Support</h3>
+            <p>
+              Organisation et accompagnement des projets pour qu’ils répondent concrètement aux besoins des utilisateurs, tout en maintenant la qualité et la fiabilité des systèmes.
+            </p>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <ContactCTA />
+  </div>
 </BaseLayout>
 
 <style>
-	.about {
-		display: flex;
-		flex-direction: column;
-		gap: 3.5rem;
-	}
+  .about {
+    display: flex;
+    flex-direction: column;
+    gap: 3.5rem;
+  }
 
-	img {
-		margin-top: 1.5rem;
-		border-radius: 1.5rem;
-		box-shadow: var(--shadow-md);
-	}
+  img {
+    margin-top: 1.5rem;
+    border-radius: 1.5rem;
+    box-shadow: var(--shadow-md);
+  }
 
-	section {
-		display: flex;
-		flex-direction: column;
-		gap: 0.5rem;
-		color: var(--gray-200);
-	}
+  section {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    color: var(--gray-200);
+  }
 
-	.section-title {
-		grid-column-start: 1;
-		font-size: var(--text-xl);
-		color: var(--gray-0);
-	}
+  .section-title {
+    grid-column-start: 1;
+    font-size: var(--text-xl);
+    color: var(--gray-0);
+  }
 
-	.content {
-		grid-column: 2 / 4;
-	}
+  .content {
+    grid-column: 2 / 4;
+  }
 
-	.content :global(a) {
-		text-decoration: 1px solid underline transparent;
-		text-underline-offset: 0.25em;
-		transition: text-decoration-color var(--theme-transition);
-	}
+  .content :global(a) {
+    text-decoration: 1px solid underline transparent;
+    text-underline-offset: 0.25em;
+    transition: text-decoration-color var(--theme-transition);
+  }
 
-	.content :global(a:hover),
-	.content :global(a:focus) {
-		text-decoration-color: currentColor;
-	}
+  .content :global(a:hover),
+  .content :global(a:focus) {
+    text-decoration-color: currentColor;
+  }
 
-	@media (min-width: 50em) {
-		.about {
-			display: grid;
-			grid-template-columns: 1fr 60% 1fr;
-		}
+  @media (min-width: 50em) {
+    .about {
+      display: grid;
+      grid-template-columns: 1fr 60% 1fr;
+    }
 
-		.about > :global(:first-child) {
-			grid-column-start: 2;
-		}
+    .about > :global(:first-child) {
+      grid-column-start: 2;
+    }
 
-		section {
-			display: contents;
-			font-size: var(--text-lg);
-		}
-	}
+    section {
+      display: contents;
+      font-size: var(--text-lg);
+    }
+  }
 </style>
